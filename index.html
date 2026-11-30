@@ -280,8 +280,7 @@
             персональных данных организации.</p>
         <form method="dialog"><button>Закрыть</button></form>
     </dialog>
-    <script>document.getElementById('policyLink').addEventListener('click', e => { e.preventDefault(); document.getElementById('policy').showModal() }); document.getElementById('request').addEventListener('submit', e => { e.preventDefault(); const d = new FormData(e.target); const body = `Тема: ${d.get('topic')}\nКонтактное лицо: ${d.get('person')}\nТелефон или почта: ${d.get('contact')}\nЧто необходимо: ${d.get('details')}`; const s = document.getElementById('status'); s.hidden = false; s.textContent = 'Откройте почтовое приложение и отправьте подготовленное письмо. Автоматическая отправка не подключена.'; location.href = 'mailto:atp@atp14.com?subject=' + encodeURIComponent(d.get('topic')) + '&body=' + encodeURIComponent(body) });</script>
-    
+
     <!-- Контейнер виджета -->
     <div id="bpmsoftocc-chat"></div>
 
